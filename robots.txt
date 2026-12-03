@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alansouza29.github.io/marques-matheus-passagens/sitemap.xml
