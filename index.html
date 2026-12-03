@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b33">
+  <meta name="description" content="Consulte passagens aéreas nacionais e internacionais com a Marques Matheus Passagens Aéreas. Solicite sua cotação pelo WhatsApp.">
+  <meta property="og:title" content="Marques Matheus Passagens Aéreas">
+  <meta property="og:description" content="Sua próxima viagem começa aqui. Consulte sua cotação pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <title>Marques Matheus Passagens Aéreas | Sua viagem começa aqui</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#071b33;--blue:#123c63;--blue2:#1d527c;--gold:#d8b46c;--gold-dark:#b58d45;--ink:#172b3e;--muted:#6e7c89;--paper:#f7f8fa;--white:#fff;--line:#e6e9ed;--shadow:0 18px 50px #09213d14}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:var(--white);line-height:1.55}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:Manrope,sans-serif}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    button{cursor:pointer}
+    .wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold-dark);font-size:.76rem;letter-spacing:.15em;font-weight:700;text-transform:uppercase}
+    .eyebrow:before{content:"";width:24px;height:1px;background:currentColor}
+    .section{padding:94px 0}
+    .section-head{max-width:640px;margin:0 auto 42px;text-align:center}
+    .section-head .eyebrow:before{display:none}
+    .section-head h2{font-size:clamp(2rem,4vw,2.7rem);line-height:1.16;letter-spacing:-.04em;margin:12px 0}
+    .section-head p{margin:0;color:var(--muted)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 23px;border:1px solid transparent;border-radius:4px;font-weight:700;font-size:.88rem;transition:.2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-gold{background:var(--gold);color:var(--navy)}
+    .btn-gold:hover{background:#e5c986}
+    .btn-outline{border-color:#ffffff8c;color:white}
+    .btn-outline:hover{background:#ffffff18}
+    .btn-blue{background:var(--navy);color:white}
+    .btn-blue:hover{background:var(--blue2)}
+    .btn-small{min-height:42px;padding:0 16px;font-size:.82rem}
+    .topbar{background:#06162a;color:#dce4ec;font-size:.78rem}
+    .topbar-inner{display:flex;justify-content:space-between;align-items:center;min-height:36px}
+    .topbar a{color:var(--gold);font-weight:700}
+    header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 18px #06162a0c}
+    .nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+    .brand-mark{width:42px;height:42px;display:grid;place-items:center;background:var(--navy);color:var(--gold);border-radius:50%;font-size:1.3rem}
+    .brand-name{font-family:Manrope,sans-serif;color:var(--navy);font-size:.94rem;font-weight:800;line-height:1.15}
+    .brand-name small{display:block;color:var(--muted);font:500 .68rem "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+    .nav-links{display:flex;align-items:center;gap:27px}
+    .nav-links a{font-size:.83rem;font-weight:600;color:#526172;transition:color .2s}
+    .nav-links a:hover{color:var(--gold-dark)}
+    .menu-toggle{display:none;border:0;background:transparent;color:var(--navy);font-size:1.6rem}
+    .hero{position:relative;min-height:630px;display:flex;align-items:center;overflow:hidden;background:var(--navy);color:white}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06162af2 0%,#071b33d9 42%,#071b3352 100%),url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=85") center 48%/cover}
+    .hero:after{content:"";position:absolute;right:9%;bottom:0;width:1px;height:115px;background:linear-gradient(transparent,var(--gold))}
+    .hero-content{position:relative;z-index:1;max-width:720px;padding:86px 0}
+    .hero .eyebrow{color:var(--gold)}
+    .hero h1{font-size:clamp(2.8rem,6.6vw,5.25rem);letter-spacing:-.055em;line-height:1.03;margin:22px 0 20px}
+    .hero h1 span{color:var(--gold)}
+    .hero p{max-width:570px;color:#e3eaf1;font-size:1.08rem;line-height:1.75;margin-bottom:32px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{margin-top:50px;display:flex;align-items:center;gap:13px;color:#d1dbe5;font-size:.8rem}
+    .hero-note:before{content:"";width:40px;height:1px;background:var(--gold)}
+    .trust-row{display:flex;justify-content:center;gap:60px;padding:28px 20px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+    .trust-item{display:flex;align-items:center;gap:11px;color:#536273;font-size:.82rem;font-weight:600}
+    .trust-icon{font-size:1.2rem;color:var(--gold-dark)}
+    .quote-section{background:var(--paper)}
+    .quote-card{max-width:930px;margin:auto;background:white;border:1px solid var(--line);box-shadow:var(--shadow);padding:clamp(24px,5vw,54px);border-radius:8px}
+    .quote-top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:28px}
+    .quote-top h2{font-size:1.7rem;margin:4px 0 6px}
+    .quote-top p{color:var(--muted);font-size:.9rem;margin:0}
+    .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    .field label,.field-label{font-size:.81rem;font-weight:700;color:#304258}
+    .field input,.field select,.field textarea{width:100%;min-height:47px;border:1px solid #dfe4e9;border-radius:4px;padding:11px 13px;background:#fff;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+    .field textarea{min-height:100px;resize:vertical}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue2);box-shadow:0 0 0 3px #1d527c18}
+    .field input::placeholder,.field textarea::placeholder{color:#9ba5ae}
+    .radio-row{display:flex;gap:10px;flex-wrap:wrap}
+    .radio-option{position:relative}
+    .radio-option input{position:absolute;opacity:0;pointer-events:none}
+    .radio-option span{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border:1px solid #dfe4e9;border-radius:4px;color:#637081;font-size:.82rem;cursor:pointer}
+    .radio-option input:checked+span{border-color:var(--blue);background:#eff4f8;color:var(--navy);font-weight:700}
+    .radio-option input:focus-visible+span{outline:2px solid var(--blue2);outline-offset:2px}
+    .form-foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:25px}
+    .form-foot small{color:var(--muted);font-size:.76rem;max-width:360px}
+    .form-message{display:none;margin-top:14px;padding:12px 14px;border-radius:4px;background:#fff4dc;color:#624914;font-size:.85rem}
+    .form-message.visible{display:block}
+    .promos{background:white}
+    .promo-tools{display:flex;justify-content:flex-end;margin-bottom:15px}
+    .admin-trigger{border:0;background:none;color:#667789;text-decoration:underline;text-underline-offset:3px;font-size:.78rem}
+    .promo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .promo-card{border:1px solid var(--line);border-radius:7px;overflow:hidden;background:white;box-shadow:0 8px 26px #0a23380a;display:flex;flex-direction:column}
+    .promo-card-top{padding:21px 21px 17px;background:var(--navy);color:white;position:relative}
+    .promo-label{display:inline-flex;align-items:center;gap:5px;color:var(--gold);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+    .promo-route{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-top:13px;font-family:Manrope,sans-serif;font-size:1.15rem;font-weight:800}
+    .promo-route .plane{color:var(--gold);font-size:1.2rem}
+    .promo-card-body{padding:18px 21px;display:flex;flex-direction:column;flex:1}
+    .promo-price{font-family:Manrope,sans-serif;font-size:1.55rem;font-weight:800;color:var(--navy);margin:0 0 2px}
+    .promo-price small{font:500 .72rem "DM Sans",sans-serif;color:var(--muted)}
+    .promo-meta{display:grid;gap:7px;color:#647283;font-size:.79rem;margin:11px 0 17px}
+    .promo-meta span{display:flex;gap:8px}
+    .promo-card .btn{width:100%;margin-top:auto}
+    .promo-disclaimer{text-align:center;color:#768493;font-size:.75rem;margin:24px auto 0}
+    .empty-state{grid-column:1/-1;text-align:center;padding:47px 25px;border:1px dashed #cfd7de;background:#fafbfc;border-radius:7px;color:#657484}
+    .empty-icon{font-size:2rem;margin-bottom:12px}
+    .empty-state h3{color:var(--navy);margin-bottom:7px}
+    .empty-state p{margin:0;font-size:.88rem}
+    .destinations{background:var(--paper)}
+    .destination-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+    .destination{height:220px;border-radius:6px;overflow:hidden;position:relative;background:#173650}
+    .destination img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .destination:hover img{transform:scale(1.06)}
+    .destination:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#071b33d9)}
+    .destination figcaption{position:absolute;z-index:1;left:15px;bottom:15px;color:white;font-family:Manrope,sans-serif;font-weight:700}
+    .destination figcaption small{display:block;color:#e1e8ef;font:500 .72rem "DM Sans",sans-serif}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:70px}
+    .about-photo{position:relative;min-height:440px}
+    .about-photo img{width:88%;height:420px;object-fit:cover;border-radius:6px}
+    .about-stamp{position:absolute;right:0;bottom:15px;width:175px;height:175px;display:grid;place-items:center;text-align:center;padding:20px;border:9px solid white;border-radius:50%;background:var(--gold);color:var(--navy);font-family:Manrope,sans-serif;font-size:.9rem;font-weight:800}
+    .about-copy h2{font-size:clamp(2rem,4vw,2.7rem);line-height:1.14;letter-spacing:-.04em;margin:14px 0}
+    .about-copy p{color:var(--muted);line-height:1.8}
+    .about-points{display:grid;gap:13px;margin:23px 0 28px}
+    .about-point{display:flex;gap:12px;align-items:flex-start;color:#455669;font-size:.9rem}
+    .about-point b{color:var(--gold-dark)}
+    .contact-section{background:var(--navy);color:white}
+    .contact-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}
+    .contact-inner h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.04em;margin:11px 0}
+    .contact-inner p{margin:0;color:#d2dde7;max-width:580px}
+    .contact-inner .eyebrow{color:var(--gold)}
+    .contact-actions{display:flex;flex-direction:column;gap:12px;min-width:215px}
+    footer{background:#06162a;color:#cfdae5;padding:50px 0 22px}
+    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;padding-bottom:38px}
+    footer .brand-name{color:white}
+    footer .brand-name small{color:#aab8c6}
+    footer .brand-mark{background:#ffffff12}
+    .footer-about p{max-width:360px;margin:17px 0 0;color:#aab8c6;font-size:.83rem;line-height:1.7}
+    footer h3{color:white;font-size:.9rem;margin:5px 0 16px}
+    .footer-links{display:grid;gap:10px;color:#aab8c6;font-size:.82rem}
+    .footer-links a:hover{color:var(--gold)}
+    .footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:20px;border-top:1px solid #ffffff1a;color:#8f9eac;font-size:.73rem}
+    .privacy-note{font-size:.82rem;color:#718091}
+    .whatsapp-float{position:fixed;z-index:30;right:24px;bottom:23px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#22c55e;color:white;box-shadow:0 7px 22px #071b3340;font-size:1.55rem;transition:transform .2s}
+    .whatsapp-float:hover{transform:scale(1.07)}
+    .modal-backdrop{display:none;position:fixed;z-index:50;inset:0;background:#06162acc;padding:20px;overflow:auto;align-items:flex-start;justify-content:center}
+    .modal-backdrop.open{display:flex}
+    .modal{width:min(760px,100%);margin:auto;background:white;border-radius:7px;box-shadow:0 22px 80px #0005}
+    .modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:23px 26px;border-bottom:1px solid var(--line)}
+    .modal-head h2{font-size:1.35rem;margin:0 0 4px;color:var(--navy)}
+    .modal-head p{font-size:.8rem;color:var(--muted);margin:0}
+    .modal-close{border:0;background:none;font-size:1.5rem;color:#607080;line-height:1}
+    .admin-body{padding:24px 26px}
+    .admin-notice{margin-bottom:20px;padding:12px 14px;background:#fff7e7;border-left:3px solid var(--gold);font-size:.8rem;color:#655126}
+    .admin-list{display:grid;gap:9px;margin-top:24px}
+    .admin-entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px;border:1px solid var(--line);border-radius:4px}
+    .admin-entry strong{display:block;font-size:.85rem;color:var(--navy)}
+    .admin-entry small{color:var(--muted);font-size:.75rem}
+    .admin-actions{display:flex;gap:7px;flex-shrink:0}
+    .admin-actions button{border:1px solid #dfe4e9;background:white;border-radius:3px;padding:7px 10px;color:#415469;font-size:.75rem}
+    .admin-actions button.delete{color:#a83535}
+    .admin-form{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .admin-form .field label{font-size:.77rem}
+    .admin-form .field input,.admin-form .field select{min-height:42px;padding:9px 10px;font-size:.85rem}
+    .admin-form .field.full{grid-column:1/-1}
+    .admin-form .check{display:flex;align-items:center;gap:9px;font-size:.82rem;color:#455669}
+    .admin-form .check input{width:17px;height:17px}
+    .admin-form-actions{grid-column:1/-1;display:flex;gap:10px;margin-top:4px}
+    .admin-status{font-size:.82rem;color:#a33d2b;min-height:20px;margin-top:8px}
+    @media(max-width:900px){
+      .nav-links{gap:15px}.nav-links a{font-size:.78rem}.nav-cta{display:none}
+      .promo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .about-grid{gap:35px}.footer-grid{gap:28px}
+    }
+    @media(max-width:680px){
+      .wrap{width:min(100% - 32px,560px)}
+      .section{padding:70px 0}
+      .topbar-inner{justify-content:center}
+      .topbar-inner span{display:none}
+      .nav{height:66px}.brand-name{font-size:.85rem}.brand-mark{width:38px;height:38px}
+      .menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:17px 22px 22px;background:white;box-shadow:0 12px 18px #06162a15;align-items:stretch;flex-direction:column;gap:0}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+      .hero{min-height:590px}.hero:before{background:linear-gradient(90deg,#06162aeF,#071b33b8),url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80") 58% center/cover}
+      .hero-content{padding:70px 0}.hero h1{font-size:clamp(2.6rem,13vw,4rem)}
+      .hero p{font-size:.98rem}
+      .trust-row{gap:17px 25px;padding:22px 16px;justify-content:flex-start}
+      .trust-item{font-size:.75rem}
+      .quote-top{display:block}.quote-top h2{font-size:1.4rem}
+      .form-grid{grid-template-columns:1fr;gap:14px}
+      .field.full{grid-column:auto}
+      .form-foot{align-items:stretch;flex-direction:column}
+      .form-foot .btn{width:100%}
+      .promo-grid{grid-template-columns:1fr}
+      .destination-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .destination{height:180px}
+      .destination figcaption{left:11px;bottom:11px;font-size:.9rem}
+      .about-grid{grid-template-columns:1fr;gap:30px}
+      .about-photo{min-height:320px}
+      .about-photo img{height:310px;width:87%}
+      .about-stamp{width:135px;height:135px;font-size:.76rem;border-width:7px}
+      .contact-inner{align-items:flex-start;flex-direction:column}
+      .contact-actions{width:100%}.contact-actions .btn{width:100%}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
+      .footer-about{grid-column:1/-1}
+      .footer-bottom{flex-direction:column}
+      .whatsapp-float{width:53px;height:53px;right:16px;bottom:16px}
+      .admin-form{grid-template-columns:1fr}
+      .admin-form .field.full,.admin-form-actions{grid-column:auto}
+      .modal-backdrop{padding:10px}
+      .modal-head,.admin-body{padding:19px}
+      .admin-entry{align-items:flex-start;flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>Atendimento personalizado para sua próxima viagem</span>
+      <a href="https://wa.me/5511927284752" target="_blank" rel="noopener noreferrer">WhatsApp: (11) 92728-4752</a>
+    </div>
+  </div>
+  <header>
+    <nav class="wrap nav" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Marques Matheus Passagens Aéreas — início">
+        <span class="brand-mark" aria-hidden="true">✈</span>
+        <span class="brand-name">MARQUES MATHEUS<small>Passagens aéreas</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio">Início</a><a href="#promocoes">Promoções</a><a href="#destinos">Destinos</a><a href="#agencia">A agência</a><a href="#contato">Contato</a>
+      </div>
+      <a class="btn btn-blue btn-small nav-cta" href="#cotacao">Solicitar cotação</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-content">
+        <span class="eyebrow">Viaje com mais possibilidades</span>
+        <h1>✈️ SUA PRÓXIMA<br><span>VIAGEM COMEÇA AQUI!</span></h1>
+        <p>Encontre passagens aéreas nacionais e internacionais com excelentes oportunidades. Consulte nossas promoções e viaje pagando preços competitivos!</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#cotacao">SOLICITAR MINHA COTAÇÃO <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="#promocoes">Ver promoções</a>
+        </div>
+        <div class="hero-note">Atendimento próximo, do planejamento ao embarque</div>
+      </div>
+    </section>
+    <div class="trust-row" aria-label="Benefícios">
+      <div class="trust-item"><span class="trust-icon">✦</span> Opções nacionais e internacionais</div>
+      <div class="trust-item"><span class="trust-icon">◎</span> Atendimento direto pelo WhatsApp</div>
+      <div class="trust-item"><span class="trust-icon">◇</span> Cotação feita para sua viagem</div>
+    </div>
+    <section class="section quote-section" id="cotacao">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Vamos planejar?</span>
+          <h2>Peça sua cotação</h2>
+          <p>Conte para nós o que você procura. Sua solicitação será organizada e aberta no WhatsApp oficial da agência.</p>
+        </div>
+        <form class="quote-card" id="quote-form">
+          <div class="quote-top">
+            <div><h2>Detalhes da viagem</h2><p>Preencha os campos para preparar sua mensagem.</p></div>
+            <span class="eyebrow">Sem compromisso</span>
+          </div>
+          <div class="form-grid">
+            <div class="field"><label for="full-name">Nome completo *</label><input id="full-name" name="name" autocomplete="name" placeholder="Como podemos chamar você?" required></div>
+            <div class="field"><label for="phone">WhatsApp com DDD *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" required></div>
+            <div class="field"><label for="email">E-mail *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required></div>
+            <div class="field"><label for="origin">Cidade ou aeroporto de origem *</label><input id="origin" name="origin" placeholder="Ex.: São Paulo (GRU)" required></div>
+            <div class="field"><label for="destination">Destino desejado *</label><input id="destination" name="destination" placeholder="Cidade, país ou aeroporto" required></div>
+            <div class="field"><label for="trip-type">Tipo de viagem *</label><select id="trip-type" name="tripType" required><option value="">Selecione</option><option>Nacional</option><option>Internacional</option></select></div>
+            <div class="field full"><span class="field-label">Trecho *</span><div class="radio-row">
+              <label class="radio-option"><input type="radio" name="journey" value="Ida e volta" checked><span>Ida e volta</span></label>
+              <label class="radio-option"><input type="radio" name="journey" value="Somente ida"><span>Somente ida</span></label>
+            </div></div>
+            <div class="field"><label for="departure">Data de ida *</label><input id="departure" name="departure" type="date" required></div>
+            <div class="field" id="return-field"><label for="return">Data de volta *</label><input id="return" name="return" type="date" required></div>
+            <div class="field"><label for="adults">Adultos *</label><select id="adults" name="adults" required><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+            <div class="field"><label for="children">Crianças</label><select id="children" name="children"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+            <div class="field"><label for="baggage">Preferência de bagagem *</label><select id="baggage" name="baggage" required><option value="">Selecione</option><option>Item pessoal</option><option>Bagagem de mão</option><option>Bagagem despachada</option><option>Quero comparar opções</option></select></div>
+            <div class="field full"><label for="notes">Observações</label><textarea id="notes" name="notes" placeholder="Horários preferidos, flexibilidade de datas ou outras informações importantes"></textarea></div>
+          </div>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-blue">ENVIAR MINHA COTAÇÃO <span aria-hidden="true">→</span></button>
+            <small>Ao enviar, o WhatsApp será aberto com os dados preenchidos. Você poderá revisar e enviar a mensagem diretamente para a agência.</small>
+          </div>
+          <div id="quote-message" class="form-message" role="status"></div>
+        </form>
+      </div>
+    </section>
+    <section class="section promos" id="promocoes">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Oportunidades selecionadas</span>
+          <h2>🔥 PROMOÇÕES IMPERDÍVEIS!</h2>
+          <p>Consulte as condições e confirme disponibilidade antes de comprar.</p>
+        </div>
+        <div class="promo-tools"><button class="admin-trigger" type="button" id="admin-open">Área administrativa · gerenciar promoções</button></div>
+        <div class="promo-grid" id="promo-grid" aria-live="polite"></div>
+        <p class="promo-disclaimer">Preços, disponibilidade, regras tarifárias e bagagens podem mudar sem aviso. Confirme os detalhes e o valor final com a agência antes da compra.</p>
+      </div>
+    </section>
+    <section class="section destinations" id="destinos">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Inspiração para embarcar</span>
+          <h2>Destinos populares</h2>
+          <p>Do próximo fim de semana à viagem dos sonhos: conte para nós para onde você quer ir.</p>
+        </div>
+        <div class="destination-grid">
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?auto=format&fit=crop&w=500&q=78" alt="Vista do Pão de Açúcar no Rio de Janeiro"><figcaption>Rio de Janeiro<small>Brasil</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1544550285-f813152fb2fd?auto=format&fit=crop&w=500&q=78" alt="Casario colorido em Salvador"><figcaption>Salvador<small>Brasil</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=500&q=78" alt="Praia de águas claras em Fortaleza"><figcaption>Fortaleza<small>Brasil</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=500&q=78" alt="Praia tropical em Recife"><figcaption>Recife<small>Brasil</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=500&q=78" alt="Mar e coqueiros em Maceió"><figcaption>Maceió<small>Brasil</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=500&q=78" alt="Rua histórica em Lisboa"><figcaption>Lisboa<small>Portugal</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=500&q=78" alt="Torre Eiffel em Paris"><figcaption>Paris<small>França</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1604147706283-d7119b5b822c?auto=format&fit=crop&w=500&q=78" alt="Castelo da Cinderela em Orlando"><figcaption>Orlando<small>Estados Unidos</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=500&q=78" alt="Praia de Miami com edifícios ao fundo"><figcaption>Miami<small>Estados Unidos</small></figcaption></figure>
+          <figure class="destination"><img loading="lazy" src="https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=500&q=78" alt="Obelisco de Buenos Aires"><figcaption>Buenos Aires<small>Argentina</small></figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="agencia">
+      <div class="wrap about-grid">
+        <div class="about-photo">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=950&q=82" alt="Viajante admirando uma paisagem">
+          <div class="about-stamp">SUA VIAGEM<br>COMEÇA AQUI</div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">Sobre a agência</span>
+          <h2>Mais perto de você em cada etapa da viagem.</h2>
+          <p>A Marques Matheus Passagens Aéreas ajuda você a encontrar opções de voos para viajar pelo Brasil e pelo mundo. Nosso atendimento é feito de forma direta e personalizada pelo WhatsApp.</p>
+          <div class="about-points">
+            <div class="about-point"><b>✦</b><span>Cotação alinhada ao seu destino, datas e preferências.</span></div>
+            <div class="about-point"><b>✦</b><span>Informações de tarifa e bagagem confirmadas antes da compra.</span></div>
+            <div class="about-point"><b>✦</b><span>Atendimento transparente, sem ofertas ou depoimentos inventados.</span></div>
+          </div>
+          <a class="btn btn-blue" href="#cotacao">Planejar minha viagem <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="section contact-section" id="contato">
+      <div class="wrap contact-inner">
+        <div><span class="eyebrow">Fale com a gente</span><h2>Pronto para tirar sua viagem do papel?</h2><p>Envie uma mensagem para consultar preços, condições e disponibilidade. Nosso canal oficial é o WhatsApp.</p></div>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="https://wa.me/5511927284752?text=Ol%C3%A1!%20Vim%20pelo%20site%20Marques%20Matheus%20Passagens%20A%C3%A9reas.%20Gostaria%20de%20consultar%20pre%C3%A7os%20e%20promo%C3%A7%C3%B5es%20de%20passagens%20a%C3%A9reas." target="_blank" rel="noopener noreferrer">CHAMAR NO WHATSAPP</a>
+          <p style="text-align:center;color:#d2dde7;font-size:.84rem;margin:0">WhatsApp oficial: (11) 92728-4752</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="privacidade">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Seus dados</span>
+          <h2>Política de privacidade</h2>
+          <p class="privacy-note">As informações inseridas no formulário de cotação não são enviadas a um servidor por este site. Ao continuar, os campos são organizados em uma mensagem e encaminhados ao WhatsApp oficial da agência somente quando você confirma o envio no WhatsApp. A agência receberá os dados que você decidir enviar e poderá usá-los para responder à sua solicitação. Não informe dados sensíveis. As promoções cadastradas neste protótipo ficam armazenadas apenas no navegador e dispositivo em que foram criadas. Para solicitar informações ou exercer seus direitos sobre dados compartilhados, fale com a agência pelo WhatsApp (11) 92728-4752.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">✈</span><span class="brand-name">MARQUES MATHEUS<small>Passagens aéreas</small></span></a>
+          <p>Opções de passagens aéreas nacionais e internacionais com atendimento próximo e direto.</p>
+        </div>
+        <div><h3>Navegue</h3><div class="footer-links"><a href="#promocoes">Promoções</a><a href="#destinos">Destinos populares</a><a href="#agencia">Sobre a agência</a><a href="#privacidade">Política de privacidade</a></div></div>
+        <div><h3>Atendimento</h3><div class="footer-links"><a href="https://wa.me/5511927284752" target="_blank" rel="noopener noreferrer">WhatsApp (11) 92728-4752</a><a href="#cotacao">Solicitar cotação</a><span>Segunda a sábado · consulte disponibilidade</span></div></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Marques Matheus Passagens Aéreas.</span><span>Preços e disponibilidade sujeitos a alteração. Confirme antes de comprar.</span></div>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/5511927284752?text=Ol%C3%A1!%20Vim%20pelo%20site%20Marques%20Matheus%20Passagens%20A%C3%A9reas.%20Gostaria%20de%20consultar%20pre%C3%A7os%20e%20promo%C3%A7%C3%B5es%20de%20passagens%20a%C3%A9reas." target="_blank" rel="noopener noreferrer" aria-label="Fale pelo WhatsApp oficial">◉</a>
+  <div class="modal-backdrop" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+    <div class="modal">
+      <div class="modal-head"><div><h2 id="admin-title">Gerenciar promoções</h2><p>Cadastre somente ofertas verificadas e atualizadas.</p></div><button class="modal-close" id="admin-close" type="button" aria-label="Fechar">×</button></div>
+      <div class="admin-body">
+        <div class="admin-notice">Este painel salva os dados somente neste navegador. Não há login, servidor ou publicação para outros dispositivos. Não cadastre informações que não tenham sido conferidas com a companhia aérea.</div>
+        <form id="promo-form">
+          <input type="hidden" name="promoId">
+          <div class="admin-form">
+            <div class="field"><label for="promo-origin">Origem *</label><input id="promo-origin" name="origin" required maxlength="70" placeholder="Ex.: São Paulo (GRU)"></div>
+            <div class="field"><label for="promo-destination">Destino *</label><input id="promo-destination" name="destination" required maxlength="70" placeholder="Ex.: Recife (REC)"></div>
+            <div class="field"><label for="promo-price">Preço total (R$) *</label><input id="promo-price" name="price" type="number" min="0.01" step="0.01" required placeholder="Preencher valor verificado"></div>
+            <div class="field"><label for="promo-dates">Datas disponíveis *</label><input id="promo-dates" name="dates" required maxlength="100" placeholder="Datas conferidas com a companhia"></div>
+            <div class="field"><label for="promo-baggage">Bagagem incluída *</label><input id="promo-baggage" name="baggage" required maxlength="100" placeholder="Detalhes confirmados"></div>
+            <div class="field"><label for="promo-updated">Data da atualização *</label><input id="promo-updated" name="updated" type="date" required></div>
+            <label class="check field full"><input type="checkbox" name="verified" required> Confirmo que preço, datas e regras desta oferta foram verificados.</label>
+            <div class="admin-form-actions"><button class="btn btn-blue btn-small" type="submit">Publicar promoção verificada</button><button class="btn btn-small" type="button" id="promo-cancel" style="border-color:#dfe4e9;color:#526172;background:white;display:none">Cancelar edição</button></div>
+          </div>
+          <div class="admin-status" id="admin-status" role="status"></div>
+        </form>
+        <h3 style="margin:22px 0 8px;color:#172b3e;font-size:1rem">Promoções cadastradas</h3>
+        <div class="admin-list" id="admin-list"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function(){
+      "use strict";
+      var whatsappNumber="5511927284752";
+      var defaultMessage="Olá! Vim pelo site Marques Matheus Passagens Aéreas. Gostaria de consultar preços e promoções de passagens aéreas.";
+      var storageKey="marquesMatheusPromotions";
+      var form=document.getElementById("quote-form");
+      var message=document.getElementById("quote-message");
+      var menuButton=document.querySelector(".menu-toggle");
+      var menu=document.getElementById("nav-links");
+      var modal=document.getElementById("admin-modal");
+      var promoForm=document.getElementById("promo-form");
+      var adminStatus=document.getElementById("admin-status");
+      var promoGrid=document.getElementById("promo-grid");
+      var adminList=document.getElementById("admin-list");
+      var returnDate=document.getElementById("return");
+      var today=new Date();
+      var localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+      document.getElementById("year").textContent=String(today.getFullYear());
+      document.getElementById("departure").min=localToday;
+      document.getElementById("return").min=localToday;
+
+      function getPromos(){
+        try{
+          var parsed=JSON.parse(localStorage.getItem(storageKey)||"[]");
+          return Array.isArray(parsed)?parsed.filter(function(item){return item&&item.verified===true&&typeof item.id==="string"}):[];
+        }catch(error){
+          console.error("Não foi possível ler as promoções salvas.",error);
+          return [];
+        }
+      }
+      function savePromos(promos){
+        try{localStorage.setItem(storageKey,JSON.stringify(promos));return true}
+        catch(error){console.error("Não foi possível salvar as promoções.",error);adminStatus.textContent="Falha ao salvar no navegador. Verifique o espaço disponível e tente novamente.";return false}
+      }
+      function escapeHtml(value){
+        return String(value).replace(/[&<>"']/g,function(char){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]});
+      }
+      function formatDate(value){
+        var parts=String(value).split("-");
+        return parts.length===3?parts[2]+"/"+parts[1]+"/"+parts[0]:value;
+      }
+      function formatPrice(value){
+        return new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"}).format(Number(value));
+      }
+      function promoWhatsApp(promo){
+        var text="Olá! Vim pelo site Marques Matheus Passagens Aéreas e gostaria de consultar esta promoção: "+promo.origin+" para "+promo.destination+". Valor anunciado: "+formatPrice(promo.price)+" (preço sujeito a alteração).";
+        return "https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(text);
+      }
+      function renderPromos(){
+        var promos=getPromos();
+        if(!promos.length){
+          promoGrid.innerHTML='<div class="empty-state"><div class="empty-icon">✈</div><h3>Nenhuma promoção publicada no momento</h3><p>Estamos preparando oportunidades verificadas. Solicite uma cotação para o seu destino.</p></div>';
+          return;
+        }
+        promoGrid.innerHTML=promos.map(function(promo){
+          return '<article class="promo-card"><div class="promo-card-top"><span class="promo-label">✦ Oferta verificada</span><div class="promo-route"><span>'+escapeHtml(promo.origin)+'</span><span class="plane">→</span><span>'+escapeHtml(promo.destination)+'</span></div></div><div class="promo-card-body"><p class="promo-price">'+formatPrice(promo.price)+' <small>preço total anunciado</small></p><div class="promo-meta"><span>▣ Datas: '+escapeHtml(promo.dates)+'</span><span>▱ Bagagem: '+escapeHtml(promo.baggage)+'</span><span>◷ Atualizado em: '+formatDate(escapeHtml(promo.updated))+'</span></div><a class="btn btn-blue btn-small" href="'+promoWhatsApp(promo)+'" target="_blank" rel="noopener noreferrer">QUERO APROVEITAR →</a></div></article>';
+        }).join("");
+      }
+      function renderAdminList(){
+        var promos=getPromos();
+        adminList.innerHTML=promos.length?promos.map(function(promo){
+          return '<div class="admin-entry"><div><strong>'+escapeHtml(promo.origin)+' → '+escapeHtml(promo.destination)+'</strong><small>'+formatPrice(promo.price)+' · atualizado em '+formatDate(escapeHtml(promo.updated))+'</small></div><div class="admin-actions"><button type="button" data-edit="'+escapeHtml(promo.id)+'">Editar</button><button type="button" class="delete" data-delete="'+escapeHtml(promo.id)+'">Excluir</button></div></div>';
+        }).join(""):'<p class="privacy-note">Nenhuma promoção cadastrada.</p>';
+      }
+      function resetPromoForm(){
+        promoForm.reset();
+        promoForm.elements.promoId.value="";
+        document.getElementById("promo-cancel").style.display="none";
+        promoForm.querySelector('button[type="submit"]').textContent="Publicar promoção verificada";
+        adminStatus.textContent="";
+      }
+      function updateJourney(){
+        var oneWay=form.querySelector('input[name="journey"]:checked').value==="Somente ida";
+        returnDate.required=!oneWay;
+        returnDate.disabled=oneWay;
+        document.getElementById("return-field").style.opacity=oneWay?".55":"1";
+        if(oneWay){returnDate.value=""}
+      }
+      form.addEventListener("change",function(event){if(event.target.name==="journey")updateJourney()});
+      form.addEventListener("submit",function(event){
+        event.preventDefault();
+        if(!form.reportValidity())return;
+        var data=new FormData(form);
+        var journey=data.get("journey");
+        var adults=Number(data.get("adults"));
+        var children=Number(data.get("children"));
+        var departure=String(data.get("departure"));
+        var returnValue=String(data.get("return")||"");
+        if(returnValue&&returnValue<departure){
+          message.textContent="A data de volta precisa ser igual ou posterior à data de ida.";
+          message.classList.add("visible");
+          returnDate.focus();
+          return;
+        }
+        var text=[
+          defaultMessage,
+          "",
+          "DADOS PARA COTAÇÃO",
+          "Nome: "+data.get("name"),
+          "WhatsApp: "+data.get("phone"),
+          "E-mail: "+data.get("email"),
+          "Origem: "+data.get("origin"),
+          "Destino: "+data.get("destination"),
+          "Tipo: "+data.get("tripType"),
+          "Trecho: "+journey,
+          "Data de ida: "+formatDate(departure),
+          journey==="Ida e volta"?"Data de volta: "+formatDate(returnValue):null,
+          "Passageiros: "+(adults+children)+" ( "+adults+" adulto(s), "+children+" criança(s) )",
+          "Bagagem: "+data.get("baggage"),
+          data.get("notes")?"Observações: "+data.get("notes"):null
+        ].filter(Boolean).join("\n");
+        var url="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(text);
+        var whatsappLink=document.createElement("a");
+        whatsappLink.href=url;
+        whatsappLink.target="_blank";
+        whatsappLink.rel="noopener noreferrer";
+        whatsappLink.click();
+        message.textContent="Sua mensagem foi preparada. Revise e toque em enviar no WhatsApp para concluir. ";
+        var fallbackLink=document.createElement("a");
+        fallbackLink.href=url;
+        fallbackLink.target="_blank";
+        fallbackLink.rel="noopener noreferrer";
+        fallbackLink.textContent="Se o WhatsApp não abrir, toque aqui.";
+        message.appendChild(fallbackLink);
+        message.classList.add("visible");
+      });
+      menuButton.addEventListener("click",function(){
+        var isOpen=menu.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded",String(isOpen));
+        menuButton.setAttribute("aria-label",isOpen?"Fechar menu":"Abrir menu");
+      });
+      menu.addEventListener("click",function(event){
+        if(event.target.tagName==="A"){menu.classList.remove("open");menuButton.setAttribute("aria-expanded","false")}
+      });
+      document.getElementById("admin-open").addEventListener("click",function(){
+        modal.classList.add("open");renderAdminList();document.getElementById("promo-origin").focus();
+      });
+      document.getElementById("admin-close").addEventListener("click",function(){modal.classList.remove("open")});
+      modal.addEventListener("click",function(event){if(event.target===modal)modal.classList.remove("open")});
+      document.addEventListener("keydown",function(event){if(event.key==="Escape")modal.classList.remove("open")});
+      document.getElementById("promo-cancel").addEventListener("click",resetPromoForm);
+      promoForm.addEventListener("submit",function(event){
+        event.preventDefault();
+        if(!promoForm.reportValidity())return;
+        var data=new FormData(promoForm);
+        if(data.get("verified")!=="on"){adminStatus.textContent="Confirme que todos os dados foram verificados.";return}
+        var price=Number(data.get("price"));
+        if(!Number.isFinite(price)||price<=0){adminStatus.textContent="Informe um preço positivo e válido.";return}
+        var promo={id:String(data.get("promoId")||Date.now()+"-"+Math.random().toString(36).slice(2,8)),origin:String(data.get("origin")).trim(),destination:String(data.get("destination")).trim(),price:price,dates:String(data.get("dates")).trim(),baggage:String(data.get("baggage")).trim(),updated:String(data.get("updated")),verified:true};
+        var promos=getPromos();
+        var existingIndex=promos.findIndex(function(item){return item.id===promo.id});
+        if(existingIndex>=0)promos[existingIndex]=promo;else promos.unshift(promo);
+        if(savePromos(promos)){resetPromoForm();renderAdminList();renderPromos()}
+      });
+      adminList.addEventListener("click",function(event){
+        var editId=event.target.getAttribute("data-edit");
+        var deleteId=event.target.getAttribute("data-delete");
+        var promos=getPromos();
+        if(editId){
+          var promo=promos.find(function(item){return item.id===editId});
+          if(!promo)return;
+          promoForm.elements.promoId.value=promo.id;
+          promoForm.elements.origin.value=promo.origin;
+          promoForm.elements.destination.value=promo.destination;
+          promoForm.elements.price.value=promo.price;
+          promoForm.elements.dates.value=promo.dates;
+          promoForm.elements.baggage.value=promo.baggage;
+          promoForm.elements.updated.value=promo.updated;
+          promoForm.elements.verified.checked=true;
+          document.getElementById("promo-cancel").style.display="inline-flex";
+          promoForm.querySelector('button[type="submit"]').textContent="Salvar alterações verificadas";
+          document.getElementById("promo-origin").focus();
+        }
+        if(deleteId){
+          var confirmed=window.confirm("Excluir esta promoção deste navegador?");
+          if(!confirmed)return;
+          var remaining=promos.filter(function(item){return item.id!==deleteId});
+          if(savePromos(remaining)){renderAdminList();renderPromos();resetPromoForm()}
+        }
+      });
+      renderPromos();
+      renderAdminList();
+      updateJourney();
+    }());
+  </script>
+</body>
+</html>
